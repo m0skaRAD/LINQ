@@ -89,7 +89,7 @@ namespace LINQ
             var higherthan = firms.Where(s => s._name == "FoodDel").SelectMany(s => s._employees).Where(e => e._salary > 13000);
             var allManagers = firms.SelectMany(s => s._employees).Where(e => e._post == "Manager");
             var phonestarts23 = firms.SelectMany(s => s._employees).Where(e => e._phone[0] == '2' && e._phone[1] == '3');
-            var emailDI = firms.SelectMany(s => s._employees).Where(e => e._email[0] == 'd' && e._phone[1] == 'i');
+            var emailDI = firms.SelectMany(s => s._employees).Where(e => e._email[0] == 'd' && e._email[1] == 'i');
             var LionelName = firms.SelectMany(s => s._employees).Where(e => e._name._name == "Lionel");
             //foreach (var employee in LionelName)
             //{
